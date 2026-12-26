@@ -1,0 +1,92 @@
+{
+  "passed": true,
+  "elapsed_seconds": 5.485,
+  "lqr_K": {
+    "scipy": [
+      -14.142135623730898,
+      -12.633214015788592,
+      -57.87665645730102,
+      -10.874160029026598
+    ],
+    "ts": [
+      -14.142135623728578,
+      -12.633214015787484,
+      -57.87665645729781,
+      -10.874160029025903
+    ],
+    "max_abs_diff": 3.204547738278052e-12,
+    "pass": true
+  },
+  "poles": {
+    "open": {
+      "max_abs_diff": 1.7763568394002505e-15,
+      "pass": true
+    },
+    "none": {
+      "max_abs_diff": 1.7763568394002505e-15,
+      "pass": true
+    },
+    "pid": {
+      "max_abs_diff": 1.1254330800625212e-12,
+      "pass": true
+    },
+    "lqr": {
+      "max_abs_diff": 1.616484723854228e-12,
+      "pass": true
+    }
+  },
+  "bode": {
+    "plant_theta_F": {
+      "max_mag_err_db": 9.947598300641403e-14,
+      "max_phase_err_deg": 2.8990143619012088e-11,
+      "pass": true
+    },
+    "loop_pid": {
+      "max_mag_err_db": 1.084998757505673e-10,
+      "max_phase_err_deg": 5.218225851422176e-11,
+      "pass": true
+    },
+    "loop_lqr": {
+      "max_mag_err_db": 1.3073986337985843e-12,
+      "max_phase_err_deg": 4.774847184307873e-12,
+      "pass": true
+    }
+  },
+  "trajectories": {
+    "none": {
+      "max_theta_err_deg": 8.50429432948441e-09,
+      "max_x_err_mm": 1.710651065245372e-08,
+      "pass": true
+    },
+    "pid": {
+      "max_theta_err_deg": 1.045237612049411e-10,
+      "max_x_err_mm": 3.4167668694351505e-09,
+      "pass": true
+    },
+    "lqr": {
+      "max_theta_err_deg": 8.677666365170986e-11,
+      "max_x_err_mm": 3.0676294837661544e-09,
+      "pass": true
+    },
+    "lqr_push": {
+      "max_theta_err_deg": 3.9465594709471903e-10,
+      "max_x_err_mm": 1.0634493285976987e-08,
+      "pass": true
+    },
+    "pid_push": {
+      "max_theta_err_deg": 4.369541438035023e-10,
+      "max_x_err_mm": 1.1250445020039024e-08,
+      "pass": true
+    }
+  },
+  "figures": [
+    "fig_acik_cevrim.png",
+    "fig_kutup_sifir.png",
+    "fig_bode.png",
+    "fig_karsilastirma.png",
+    "fig_bozucu.png",
+    "fig_kaldirma.png",
+    "fig_gurultu.png",
+    "fig_dogrulama.png"
+  ]
+}
